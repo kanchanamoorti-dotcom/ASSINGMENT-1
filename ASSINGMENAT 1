@@ -1,0 +1,24 @@
+How Java differs from other programming language like C?
+Platform Independence,Execution Model,Object-Oriented Features,Object-Oriented Features,Security,Multithreading,Use Cases,Execution Model
+
+How to check the version of java in command prompt?
+Open Command PrompT
+Press Win + R, type cmd, and press Enter
+Type the following command and press Enter:
+java -version
+
+If i write a java program in Linux OS, is it possible to run in Windows OS? possible means why it is possible?
+Yes, it is possible to run a Java program written on Linux in Windows.
+Here’s how it works in simple terms:
+Java source code (.java) is the same on all operating systems
+When you compile it, Java does not create OS-specific machine code.
+Instead, it creates bytecode (.class file).
+This bytecode runs on the Java Virtual Machine (JVM).
+Each operating system (Linux, Windows, macOS) has its own JVM.
+As long as Windows has a compatible JVM installed, the same .class file will run without changes
+
+Why we are using Selenium with Java instead of other combination like Selenium + Ruby or Selenium+ Python?
+We use Selenium with Java not because it is the only option, but because it offers some practical advantages, especially in industry and enterprise testing.
+Selenium works equally well with Java, Python, Ruby, C#, and JavaScript.
+Why Selenium + Java is widely used:
+1. Strong Industry Adoption,2. Excellent Selenium Support,3.Rich Testing Ecosystem,4.Performance & Scalability,5.Performance & Scalability,6.Strong Community & Learning Resources.
